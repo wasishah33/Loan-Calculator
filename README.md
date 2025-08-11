@@ -1,5 +1,12 @@
 # Financial Loan Calculator Widget
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-f7df1e.svg?style=flat-square&logo=javascript&logoColor=000)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-blueviolet.svg?style=flat-square&logo=bootstrap&logoColor=fff)
+![Status](https://img.shields.io/badge/Status-Stable-brightgreen.svg?style=flat-square)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)
+![Mobile Friendly](https://img.shields.io/badge/Mobile-Friendly-1da1f2.svg?style=flat-square)
+
 A comprehensive, responsive loan calculator built with JavaScript and Bootstrap that provides detailed loan calculations and amortization schedules.
 
 ![Calculator](images/image1.png)
